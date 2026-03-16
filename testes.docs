@@ -1,0 +1,825 @@
+contar_vogais(const char *str)
+
+Teste
+Entrada
+Saída Esperada
+1
+""
+0
+2
+"a"
+1
+3
+"abc"
+1
+4
+"AEIOU"
+5
+5
+"xyz"
+0
+6
+"Casa"
+2
+7
+"Programacao"
+5
+8
+"HELLO"
+2
+9
+"12345"
+0
+10
+"a e i o u"
+5
+
+
+contar_consoantes(const char *str)
+
+Teste
+Entrada
+Saída
+1
+""
+0
+2
+"abc"
+2
+3
+"aeiou"
+0
+4
+"xyz"
+3
+5
+"Casa"
+2
+6
+"HELLO"
+3
+7
+"123abc"
+2
+8
+"programacao"
+6
+9
+"A B C"
+2
+10
+"!!!"
+0
+
+
+contar_palavras(const char *str)
+
+Teste
+Entrada
+Saída
+1
+""
+0
+2
+"ola"
+1
+3
+"ola mundo"
+2
+4
+"ola mundo"
+2
+5
+" ola mundo "
+2
+6
+"um dois tres"
+3
+7
+"a b c d"
+4
+8
+"palavra"
+1
+9
+"linha1\nlinha2"
+2
+10
+"a\tb\tc"
+3
+
+
+
+contar_letras_maiusculas(const char *str)
+
+Teste
+Entrada
+Saída
+1
+""
+0
+2
+"abc"
+0
+3
+"ABC"
+3
+4
+"AbC"
+2
+5
+"Hello World"
+2
+6
+"123ABC"
+3
+7
+"programacao"
+0
+8
+"TESTE"
+5
+9
+"JavaScript"
+2
+10
+"!@#A"
+1
+
+
+eh_palindromo(const char *str)
+
+Teste
+Entrada
+Saída
+1
+"ovo"
+1
+2
+"arara"
+1
+3
+"casa"
+0
+4
+"Ame a ema"
+1
+5
+"Socorram me subi no onibus em Marrocos"
+1
+6
+"abcba"
+1
+7
+"abcd"
+0
+8
+""
+1
+9
+"a"
+1
+10
+"Roma me tem amor"
+1
+
+
+
+contar_ocorrencias(const char *str, char c)
+
+Teste
+Entrada
+Caractere
+Saída
+1
+"banana"
+a
+3
+2
+"banana"
+b
+1
+3
+"banana"
+x
+0
+4
+""
+a
+0
+5
+"aaaaa"
+a
+5
+6
+"Casa"
+a
+2
+7
+"Hello"
+l
+2
+8
+"123123"
+1
+2
+9
+"test"
+t
+2
+10
+"ABC"
+a
+0
+
+
+contar_substring(const char *texto,const char *busca)
+
+Teste
+Texto
+Busca
+Saída
+1
+"banana"
+"na"
+2
+2
+"aaaa"
+"aa"
+2
+3
+"abcabcabc"
+"abc"
+3
+4
+"hello world"
+"world"
+1
+5
+"teste"
+"x"
+0
+6
+"ababab"
+"ab"
+3
+7
+"aaaaa"
+"aaa"
+1
+8
+"casa casa"
+"casa"
+2
+9
+"programacao"
+"pro"
+1
+10
+"abcdef"
+"gh"
+0
+
+
+
+converter_para_maiusculas(char *str)
+
+Teste
+Entrada
+Saída Esperada
+1
+"abc"
+"ABC"
+2
+"Hello"
+"HELLO"
+3
+"123abc"
+"123ABC"
+4
+"teste"
+"TESTE"
+5
+"ABC"
+"ABC"
+6
+"aBcD"
+"ABCD"
+7
+""
+""
+8
+"ola mundo"
+"OLA MUNDO"
+9
+"java"
+"JAVA"
+10
+"c123"
+"C123"
+
+
+converter_para_minusculas(char *str)
+
+Teste
+Entrada
+Saída
+1
+"ABC"
+"abc"
+2
+"HELLO"
+"hello"
+3
+"123ABC"
+"123abc"
+4
+"TESTE"
+"teste"
+5
+"abc"
+"abc"
+6
+"AbCd"
+"abcd"
+7
+""
+""
+8
+"OLA MUNDO"
+"ola mundo"
+9
+"JAVA"
+"java"
+10
+"C123"
+"c123"
+
+
+
+inverter_string(char *str)
+
+Teste
+Entrada
+Saída
+1
+"abc"
+"cba"
+2
+"hello"
+"olleh"
+3
+"a"
+"a"
+4
+""
+""
+5
+"12345"
+"54321"
+6
+"ab"
+"ba"
+7
+"teste"
+"etset"
+8
+"programa"
+"amargorp"
+9
+"xyz"
+"zyx"
+10
+"abcd"
+"dcba"
+
+
+remover_espacos_extras(char *str)
+
+Teste
+Entrada
+Saída
+1
+" ola mundo "
+"ola mundo"
+2
+"ola mundo"
+"ola mundo"
+3
+"ola mundo"
+"ola mundo"
+4
+" teste"
+"teste"
+5
+"teste "
+"teste"
+6
+"a b c"
+"a b c"
+7
+""
+""
+8
+" "
+" "
+9
+"java c"
+"java c"
+10
+"a b"
+"a b"
+
+
+
+substituir_caractere(char *str,char antigo,char novo)
+
+Teste
+Entrada
+Antigo
+Novo
+Saída
+1
+"banana"
+a
+o
+"bonono"
+2
+"teste"
+e
+i
+"tisti"
+3
+"abc"
+x
+y
+"abc"
+4
+"aaaa"
+a
+b
+"bbbb"
+5
+"hello"
+l
+x
+"hexxo"
+6
+""
+a
+b
+""
+7
+"1231"
+1
+9
+"9239"
+8
+"casa"
+a
+e
+"cese"
+9
+"java"
+j
+J
+"Java"
+10
+"abc"
+c
+d
+"abd"
+
+
+primeiro_indice(const char *str,char c)
+
+Teste
+Entrada
+c
+Saída
+1
+"banana"
+a
+1
+2
+"banana"
+b
+0
+3
+"banana"
+n
+2
+4
+"banana"
+x
+-1
+5
+""
+a
+-1
+6
+"abc"
+c
+2
+7
+"hello"
+l
+2
+8
+"aaaa"
+a
+0
+9
+"teste"
+t
+0
+10
+"xyz"
+z
+2
+
+
+
+
+ultimo_indice(const char *str,char c)
+
+Teste
+Entrada
+c
+Saída
+1
+"banana"
+a
+5
+2
+"banana"
+b
+0
+3
+"banana"
+n
+4
+4
+"banana"
+x
+-1
+5
+""
+a
+-1
+6
+"abc"
+c
+2
+7
+"hello"
+l
+3
+8
+"aaaa"
+a
+3
+9
+"teste"
+t
+3
+10
+"xyz"
+z
+2
+
+
+extrair_iniciais(char *destino,const char *nome)
+
+Teste
+Entrada
+Saída
+1
+"Maria Silva"
+"MS"
+2
+"Joao da Silva"
+"JDS"
+3
+"Ana"
+"A"
+4
+"Pedro Paulo Souza"
+"PPS"
+5
+"Carlos Alberto"
+"CA"
+6
+"Luiz Inacio Lula"
+"LIL"
+7
+"Maria"
+"M"
+8
+"Jose da Costa"
+"JDC"
+9
+"Ana Beatriz Costa"
+"ABC"
+10
+"Paulo Roberto"
+"PR"
+
+
+
+eh_anagrama(const char *a,const char *b)
+
+Teste
+Entrada A
+Entrada B
+Saída
+1
+"amor"
+"roma"
+1
+2
+"listen"
+"silent"
+1
+3
+"abc"
+"cab"
+1
+4
+"abc"
+"abcd"
+0
+5
+"hello"
+"world"
+0
+6
+"roma"
+"amor"
+1
+7
+"teste"
+"sete"
+0
+8
+"anagrama"
+"amaragan"
+1
+9
+"abc"
+"def"
+0
+10
+"rat"
+"tar"
+1
+
+
+contar_digitos(const char *str)
+
+Teste
+Entrada
+Saída
+1
+"123"
+3
+2
+"abc"
+0
+3
+"a1b2c3"
+3
+4
+"000"
+3
+5
+"abc123"
+3
+6
+""
+0
+7
+"1a2b3c4"
+4
+8
+"9"
+1
+9
+"teste1"
+1
+10
+"123abc456"
+6
+
+
+
+eh_alfabetico(const char *str)
+
+Teste
+Entrada
+Saída
+1
+"abc"
+1
+2
+"ABC"
+1
+3
+"abc123"
+0
+4
+"123"
+0
+5
+"hello"
+1
+6
+"ola mundo"
+0
+7
+""
+1
+8
+"Java"
+1
+9
+"C99"
+0
+10
+"teste!"
+0
+
+
+eh_numerico(const char *str)
+
+Teste
+Entrada
+Saída
+1
+"123"
+1
+2
+"00123"
+1
+3
+"abc"
+0
+4
+"123abc"
+0
+5
+""
+1
+6
+"9"
+1
+7
+"12 3"
+0
+8
+"000"
+1
+9
+"a1"
+0
+10
+"4567"
+1
+
+
+
+capitalizar_palavras(char *str)
+
+Teste
+Entrada
+Saída
+1
+"ola mundo"
+"Ola Mundo"
+2
+"java programming"
+"Java Programming"
+3
+"hello world"
+"Hello World"
+4
+"a b c"
+"A B C"
+5
+"teste"
+"Teste"
+6
+"programacao em c"
+"Programacao Em C"
+7
+""
+""
+8
+"abc def ghi"
+"Abc Def Ghi"
+9
+"open ai"
+"Open Ai"
+10
+"estrutura de dados"
+"Estrutura De Dados"
