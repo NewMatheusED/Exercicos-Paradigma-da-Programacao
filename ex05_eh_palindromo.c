@@ -1,4 +1,3 @@
-#include <stdio.h>
 #include <string.h>
 
 /**
@@ -38,22 +37,4 @@ int eh_palindromo(const char *str) {
     }
 
     return 1;
-}
-
-int main(void) {
-    printf("=== Testes eh_palindromo ===\n\n");
-
-    printf("Teste 1  - \"ovo\":          %d (esperado 1)\n", eh_palindromo("ovo"));
-    printf("Teste 2  - \"arara\":        %d (esperado 1)\n", eh_palindromo("arara"));
-    printf("Teste 3  - \"casa\":         %d (esperado 0)\n", eh_palindromo("casa"));
-    printf("Teste 4  - \"Ame a ema\":    %d (esperado 1)\n", eh_palindromo("Ame a ema"));
-    printf("Teste 5  - \"Socorram me subi no onibus em Marrocos\": %d (esperado 1)\n",
-           eh_palindromo("Socorram me subi no onibus em Marrocos"));
-    printf("Teste 6  - \"abcba\":        %d (esperado 1)\n", eh_palindromo("abcba"));
-    printf("Teste 7  - \"abcd\":         %d (esperado 0)\n", eh_palindromo("abcd"));
-    printf("Teste 8  - \"\":             %d (esperado 1)\n", eh_palindromo(""));
-    printf("Teste 9  - \"a\":            %d (esperado 1)\n", eh_palindromo("a"));
-    printf("Teste 10 - \"Roma me tem amor\": %d (esperado 1)\n", eh_palindromo("Roma me tem amor"));
-
-    return 0;
 }
