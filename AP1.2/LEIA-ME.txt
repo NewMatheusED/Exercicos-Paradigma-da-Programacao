@@ -1,0 +1,20 @@
+Observacao sobre o operador += encadeado
+
+
+No arquivo main.cpp original, o operador += era utilizado de forma encadeada numa unica expressao:
+
+A += 1 += 2 += 3 += 4;
+
+Rodando isso, eu sempre recebia o erro: "error: lvalue required as left operand of assignment"
+
+A forma como vi, sendo a mais correta de encadear, seria com os parenteses explicitos:
+
+(((A += 1) += 2) += 3) += 4;
+
+Para manter o codigo legivel e sem risco de confusao, preferi por separar as chamadas em instrucoes individuais:
+
+A += 1; A += 2; A += 3; A += 4;
+
+O comportamento e identico em todos os casos, os mesmos elementos sao inseridos no conjunto, na mesma ordem. A unica diferenca e sintatica
+
+Essa mesma correcao foi aplicada tanto no main.cpp quanto no arquivo de testes, em todas as ocorrencias do padrao encadeado
